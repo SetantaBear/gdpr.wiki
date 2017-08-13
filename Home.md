@@ -1,6 +1,6 @@
- # Header 1 Welcome to the gdpr wiki!
+#  Welcome to the gdpr wiki!
 
-  # Header 2 Development
+##  Development
 Tech Stack 
 Ruby on Rails 
 Ruby version: ruby 2.3.3p222
@@ -9,10 +9,10 @@ Rails verson: Rails 5.1.3
 git repo
 https://github.com/SetantaBear/gdpr
 
- # Header 2 Project Management 
+##  Project Management 
  Project management is carried out using ZenHub  - a project management plugin for Git hub
  
- # Header 2 Communication 
+  ## Communication 
  Slack is the Communication Tool for use 
  Slack url is startstartupfionn.slack.com
  Git hub and Zen hub are both configured to work with slack 
